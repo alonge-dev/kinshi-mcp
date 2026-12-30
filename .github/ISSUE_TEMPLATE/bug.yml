@@ -1,0 +1,22 @@
+name: Client bug
+description: Report unexpected behavior in the public client, examples or skills.
+body:
+  - type: markdown
+    attributes:
+      value: Use fictional details only. Report security issues privately to security@kinshi.app.
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce with synthetic data
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual result
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Commit, OS, client and Node version

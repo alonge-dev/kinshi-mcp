@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security or account support
+    url: https://www.kinshi.app/contact
+    about: Send security reports and private account questions directly to Kinshi.
